@@ -1,0 +1,23 @@
+# PHP / Composer
+vendor/
+composer.lock
+
+# File environment / konfigurasi rahasia
+.env
+phpenv/
+
+# Cache / log
+*.log
+*.cache
+
+# XAMPP
+xampp/tmp/
+xampp/logs/
+
+# IDE / editor
+.idea/
+.vscode/
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
